@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Noman Paws</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { background: #1a1a1a; color: white; text-align: center; font-family: sans-serif; margin-top: 50px; }
+        .coin { width: 200px; border-radius: 50%; cursor: pointer; transition: transform 0.1s; }
+        .coin:active { transform: scale(0.95); }
+        #score { font-size: 48px; font-weight: bold; margin: 20px 0; color: #ffcc00; }
+    </style>
+</head>
+<body>
+    <h1>🐾 NOMAN PAWS 🐾</h1>
+    <div id="score">0</div>
+    <img src="https://i.ibb.co/pW6z8V9/paws-logo.png" class="coin" onclick="tap()">
+    <p>Tap the paw to earn!</p>
+    <script>
+        let count = 0;
+        function tap() {
+            count++;
+            document.getElementById('score').innerText = count;
+        }
+    </script>
+</body>
+</html>
